@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --btn-color:rgb(42, 68, 239);
+    --whiteBg: rgb(255, 255, 255);
+    --darkBg: black;
+    --font-color: rgba(10, 12, 63, 0.815);
+}
+body{
+    font-family:Arial, Helvetica, sans-serif ;
+    color: var(--font-color);
+    background:linear-gradient( to right,rgb(164, 100, 198),rgb(171, 66, 223),rgb(120, 13, 227));
+    
+}
+.container{
+    width:100%;
+    height: auto;
+    padding: 20px;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+.inputForm {
+    width:450px;
+    height: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: var(--whiteBg);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.341);
+}
+.inputForm header{
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.inputForm input{
+    width: 80%;
+    height: 35px;
+    margin: 8px 0;
+    padding: 0 10px;
+    border-radius: 5px;
+    border:1px solid rgba(0, 0, 0, 0.205);
+    font-size: 16px;
+}
+.inputForm button{
+    width: 50%;
+    height: 40px;
+    margin-bottom: 5px;
+    border:none;
+    border-radius: 5px;
+    background-color: var(--btn-color);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.inputForm button:hover {
+    background-color: rgb(29, 48, 166);
+}
+@media (max-width:700px) {
+    .inputForm button{
+        height: 30px;
+    }
+    .container{
+        flex-direction: column;
+        gap:20px;
+    }
+}
+
+.searchGroup {
+    width:450px;
+    height: auto;
+    padding: 10px;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: var(--whiteBg);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.341);
+}
+.searchGroup header{
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.searchGroup input{
+    width: 80%;
+    height: 35px;
+    margin: 8px 0;
+    padding: 0 10px;
+    border-radius: 5px;
+    border:1px solid rgba(0, 0, 0, 0.205);
+    font-size: 16px;
+}
+.searchGroup button{
+    width: 50%;
+    height: 40px;
+    margin-bottom: 5px;
+    border:none;
+    border-radius: 5px;
+    background-color: var(--btn-color);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.searchGroup button:hover {
+    background-color: rgb(29, 48, 166);
+}
+.searched{
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@media (max-width:700px) {
+    .searchGroup button{
+        height: 30px;
+    }
+}

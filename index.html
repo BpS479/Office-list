@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="office.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- input form group -->
+        <div class="inputForm">
+            <header>ဝန်ထမ်း စာရင်း</header>
+            <input type="text" id="name" placeholder="အမည်ကိုထည့်ပါ">
+            <input type="number" id="age" placeholder="အသက်ကိုထည့်ပါ">
+            <input type="text" id="position" list="positions" placeholder="ရာထူးကိုထည့်ပါ/အလုပ်အကိုင်ထည့်ပါ">
+            <datalist id="positions">
+                <option value="ကျောင်းသား" label="ကျောင်းသား">
+                <option value="Doctor" label="Doctor">
+                <option value="Nurse" label="Nurse">
+                <option value="Nurse-aid" label="Nurse-aid">
+                <option value="လုံခြုံရေးဝန်ထမ်း" label="လုံခြုံရေးဝန်ထမ်း">
+                <option value="သန့်ရှင်းရေးဝန်ထမ်း" label="သန့်ရှင်းရေးဝန်ထမ်း">
+            </datalist>
+            <input type="number" id="salary" placeholder="လစာထည့်ပါ">
+            <input type="text" id="address" placeholder="လိပ်စာကိုထည့်ပါ">
+            <button id="addStaffBtn">စာရင်းသွင်းမည်</button>
+            <button id="deleteAllBtn">စာရင်းအားလုံးကို ဖျက်မည်</button>
+            <p><a href="list.html">စာရင်းများကိုကြည့်ရန် နှိပ်ပါ</a></p>
+        </div>
+
+        <!-- search form group -->
+        <div class="searchGroup">
+            <header>စာရင်းရှိဝန်ထမ်းရှာရန်</header>
+            <input type="text" id="byName" placeholder="အမည်ဖြင့်ရှာရန်">
+            <input type="text" id="byAge" placeholder="အသက်ဖြင့်ရှာရန်"><br>
+            <button id="search">Search</button><br>
+
+            <div class="searched">
+                <p>အမည် :<span id="searchName"></span></p>
+                <p>အသက် :<span id="searchAge"></span></p>
+                <p>အလုပ်အကိုင်/ရာထူး :<span id="searchPosition"></span></p>
+                <p>လစာ/ဝင်ငွေ :<span id="searchSalary"></span></p>
+                <p>လိပ်စာ :<span id="searchAddress"></span></p>
+                <p>ID :<span id="searchID"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- java script -->
+    <script src="index.js"></script>
+</body>
+
+</html>
